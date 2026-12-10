@@ -1,8 +1,8 @@
 {
   "name": "verbex-lab-tools",
   "displayName": "Verbex Lab Tools",
-  "version": "1.0.1",
-  "description": "Exact wet-lab calculations and lab documentation for Claude: solution prep, dilutions, serial dilutions, PCR and qPCR master mixes, LNP formulations, plate maps, protocol and lab notebook templates, and 16 editable lab documentation templates.",
+  "version": "1.1.0",
+  "description": "Exact wet-lab calculations and lab documentation for Claude: solution prep, dilutions, serial dilutions, PCR and qPCR master mixes, LNP formulations, plate maps, cell counts and seeding, ELISA standard curves, BCA and Bradford protein assays, protocol and lab notebook templates, and 16 editable lab documentation templates.",
   "author": {
     "name": "Verbex",
     "url": "https://www.verbalexperiment.com"
@@ -11,5 +11,5 @@
   "privacyPolicyUrl": "https://www.verbalexperiment.com/privacy",
   "repository": "https://github.com/deepmajithia/verbex-claude-plugin",
   "license": "MIT",
-  "keywords": ["lab", "biology", "chemistry", "molarity", "dilution", "qPCR", "LNP", "plate map", "SOP", "lab notebook"]
+  "keywords": ["lab", "biology", "chemistry", "molarity", "dilution", "qPCR", "LNP", "plate map", "ELISA", "BCA", "hemocytometer", "SOP", "lab notebook"]
 }
